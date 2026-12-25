@@ -292,7 +292,7 @@ class IrModelSynchroCache(orm.Model):
                     tok = '_%s' % xrefs[1]
                     recs = self.pool['ir.model.data'].browse(self._cr, self._uid,
                         self.pool['ir.model.data'].search(self._cr, self._uid,
-                            [('module', '=', 'l10n_it_fiscal'),
+                            [('module', '=', 'l10n_it_coa'),
                              ('name', 'like', r'_\%s' % tok),
                              ('model', '=', 'account.account')]))
                     for xref in recs:

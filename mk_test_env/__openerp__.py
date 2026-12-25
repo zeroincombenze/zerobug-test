@@ -10,7 +10,7 @@
 {
     'name': 'Manage Test Environment',
     'summary': 'Create, update or clean-up test environment',
-    'version': '7.0.0.1.2',
+    'version': '7.0.0.1.3',
     'category': 'Tools',
     'author': 'SHS-AV s.r.l.',
     'website': 'https://www.zeroincombenze.it/servizi-le-imprese/',

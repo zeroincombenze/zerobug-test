@@ -32,7 +32,7 @@ class WizardMakeTestEnvironment(orm.TransientModel):
 
     MODULES_COA = {
         'l10n_it': ['l10n_it', 'date_range'],
-        'zero': ['l10n_it_fiscal', 'date_range'],
+        'zero': ['l10n_it_coa', 'date_range'],
         'axilor': ['l10n_it_coa_base', 'date_range']
     }
     errors = []
@@ -72,7 +72,7 @@ class WizardMakeTestEnvironment(orm.TransientModel):
             'Chart of Account',
             help='Select Chart od Account to install, if new company\n'
                  '"Default Odoo Chart Account" (module l10n_it) is minimal\n'
-                 '"Zeroincombenze CoA" (module l10n_it_fiscal) is a full CoA\n'
+                 '"Zeroincombenze CoA" (module l10n_it_coa) is a full CoA\n'
                  '"Axilor CoA" is a Zeroincombenze CoA plus multilevel accounts\n'
                  '"Test" is internal testing CoA'
         ),
