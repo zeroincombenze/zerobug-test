@@ -35,7 +35,7 @@ MODULES_NEEDED = {
     'coa': {
         'test': [],
         'l10n_it': ['l10n_it'],
-        'zero': ['l10n_it_fiscal'],
+        'zero': ['l10n_it_coa'],
         'powerp': ['l10n_it_coa_base']
     },
     'load_coa': {
@@ -58,7 +58,7 @@ MODULES_NEEDED = {
     'load_invoice': ['account', 'account_accountant', 'account_cancel',
                      'payment', 'l10n_it_einvoice_in', 'l10n_it_einvoice_out'],
 }
-COA_MODULES = ['l10n_it', 'l10n_it_fiscal', 'l10n_it_coa_base']
+COA_MODULES = ['l10n_it', 'l10n_it_coa', 'l10n_it_coa_base']
 
 class WizardMakeTestEnvironment(models.TransientModel):
     _name = "wizard.make.test.environment"
@@ -102,7 +102,7 @@ class WizardMakeTestEnvironment(models.TransientModel):
         'Chart of Account',
         help='Select Chart od Account to install, if new company\n'
              '"Default Odoo Chart Account" (module l10n_it) is minimal\n'
-             '"Zeroincombenze CoA" (module l10n_it_fiscal) is a full CoA\n'
+             '"Zeroincombenze CoA" (module l10n_it_coa) is a full CoA\n'
              '"Powero CoA" means manual CoA\n'
              '"Test" is internal testing CoA',
         default='zero')
@@ -179,7 +179,7 @@ class WizardMakeTestEnvironment(models.TransientModel):
                 elif isinstance(MODULES_NEEDED[item], dict):
                     module_list += MODULES_NEEDED[item].get(getattr(self, item))
         if not any([x for x in module_list if x in COA_MODULES]):
-            module_list.append('l10n_it_fiscal')
+            module_list.append('l10n_it_coa')
         return module_list
 
     @api.model
@@ -284,7 +284,7 @@ class WizardMakeTestEnvironment(models.TransientModel):
                 if not vals[field]:
                     tok = '_%s' % xrefs[1]
                     recs = self.env['ir.model.data'].search(
-                        [('module', '=', 'l10n_it_fiscal'),
+                        [('module', '=', 'l10n_it_coa'),
                          ('name', 'like', r'_\%s' % tok),
                          ('model', '=', 'account.account')])
                     for xref in recs:
