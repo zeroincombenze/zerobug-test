@@ -21,7 +21,6 @@ develop-eggs/
 dist/
 eggs/
 lib/
-!web_context_help/lib/
 lib64/
 parts/
 sdist/
@@ -69,6 +68,10 @@ logs/
 # Visual Studio cache/options directory
 .vs/
 .vscode
+
+# Claude Ai
+.claude
+CLAUDE.md
 
 # OSX Files
 .DS_Store
@@ -118,4 +121,8 @@ stdout.log
 *.z0i
 #
 # tools building path
+#
+#
+# odoo repositories
+#
 !static/lib/

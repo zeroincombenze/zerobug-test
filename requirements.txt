@@ -1,7 +1,7 @@
 # generated from manifests external_dependencies
 future
 os0
-past
+# past    # provided by future
 python_plus
 z0bug_odoo
 zerobug

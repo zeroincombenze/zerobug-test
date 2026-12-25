@@ -6,7 +6,7 @@
 #
 {
     "name": "Help for sale order",
-    "version": "16.0.1.0.0",
+    "version": "16.0.1.0.1",
     "category": "Hidden/Tools",
     "summary": "Context help pages for sale orders",
     "author": "Zeroincombenze srls",
